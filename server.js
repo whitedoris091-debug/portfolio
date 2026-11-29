@@ -26,6 +26,7 @@ const MIME = {
 
 const server = http.createServer((req, res) => {
   let urlPath = req.url.split('?')[0];
+  try { urlPath = decodeURIComponent(urlPath); } catch (e) {}
   if (urlPath === '/') urlPath = '/index.html';
 
   const fp = path.join(ROOT, urlPath);

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="600" viewBox="0 0 1080 600">
+<rect width="1080" height="600" fill="#0b1220"/>
+<text x="60" y="54" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="26" font-weight="800" fill="#e2e8f0">自研工具矩阵（11+ 版本迭代）</text>
+<rect x="80" y="90" width="280" height="150" rx="14" fill="#111c2e" stroke="#38bdf8" stroke-width="2"/>
+<text x="100" y="130" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="20" font-weight="800" fill="#38bdf8">QuickPaste</text>
+<text x="100" y="156" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="14" fill="#64748b">v3.0+</text>
+<text x="100" y="188" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1">Ctrl+Alt+Q · 悬浮</text>
+<text x="100" y="208" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1">面板一键粘贴 + 计算器</text>
+<text x="100" y="228" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1"></text>
+<rect x="380" y="90" width="280" height="150" rx="14" fill="#111c2e" stroke="#818cf8" stroke-width="2"/>
+<text x="400" y="130" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="20" font-weight="800" fill="#818cf8">DocReplacer</text>
+<text x="400" y="156" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="14" fill="#64748b">v1.0</text>
+<text x="400" y="188" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1">Ctrl+Alt+R · Wo</text>
+<text x="400" y="208" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1">rd 模板字段批量替换</text>
+<text x="400" y="228" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1"></text>
+<rect x="680" y="90" width="280" height="150" rx="14" fill="#111c2e" stroke="#34d399" stroke-width="2"/>
+<text x="700" y="130" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="20" font-weight="800" fill="#34d399">LegalAssistant</text>
+<text x="700" y="156" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="14" fill="#64748b">v2.2</text>
+<text x="700" y="188" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1">Ctrl+Alt+L · 填写</text>
+<text x="700" y="208" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1">+生成+OCR 三合一</text>
+<text x="700" y="228" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1"></text>
+<rect x="80" y="90" width="280" height="150" rx="14" fill="#111c2e" stroke="#f87171" stroke-width="2"/>
+<text x="100" y="130" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="20" font-weight="800" fill="#f87171">CollectionProofFinder</text>
+<text x="100" y="156" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="14" fill="#64748b">验证失败</text>
+<text x="100" y="188" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1">催缴记录自动查找 · ROI </text>
+<text x="100" y="208" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1">验证不如人工 → 主动放弃</text>
+<text x="100" y="228" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="13" fill="#cbd5e1"></text>
+<text x="380" y="300" font-family:'PingFang SC','Microsoft YaHei',sans-serif font-size="16" fill="#94a3b8">结构化数据（身份证号）→ 自动化可行；非结构化（聊天流催缴）→ 验证不可行 → 及时止损</text>
+</svg>
